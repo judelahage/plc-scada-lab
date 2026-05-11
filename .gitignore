@@ -1,0 +1,16 @@
+# OpenPLC Editor build output (generated files, not source)
+plc/build/
+
+# Ignition Designer local cache
+.ignition/
+
+# Notes scratch pad
+notes/
+
+# Temp files
+*.tmp
+*.zip
+
+# Python
+__pycache__/
+*.pyc
